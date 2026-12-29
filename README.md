@@ -41,7 +41,7 @@ Bounds for which the level of available verification is currently at minimal lev
 | [11b](https://teorth.github.io/optimizationproblems/constants/11b.html) | Critical exponent for isoperimetric inequality on the Hamming cube | 0.5 | 0.5 |
 | [12a](https://teorth.github.io/optimizationproblems/constants/12a.html) | The Beardwood–Halton–Hammersley constant | 0.6277 (0.66905*) | 0.8810 (0.83034*) |
 | [12b](https://teorth.github.io/optimizationproblems/constants/12b.html) | Three-dimensional Beardwood–Halton–Hammersley (travelling salesman) constant | 0.6462 (0.6671*) | 1.0700 (0.8779*) |
-| [13a](https://teorth.github.io/optimizationproblems/constants/13a.html) | Moser's convex worm cover constant | 0.232239 (0.2395*) | 0.2564005641 (0.2479485223*) |
+| [13a](https://teorth.github.io/optimizationproblems/constants/13a.html) | Moser's convex worm cover constant | 0.232239 (0.2395*) | 0.2564005641 (0.2473357828*) |
 | [13b](https://teorth.github.io/optimizationproblems/constants/13b.html) | Lebesgue's convex universal cover constant | 0.8355 (0.8385*) | 0.84408135 (0.8440811191*) |
 | [13c](https://teorth.github.io/optimizationproblems/constants/13c.html) | Moser's convex worm cover constant (reflections allowed) | 0.232239 (0.24*) | 0.2617993878 (0.2463322373*) |
 | [14](https://teorth.github.io/optimizationproblems/constants/14a.html) | Smallest $n$ for which the value of $BB(n)$ is undecidable | 6 | 432 (172*) |
@@ -63,6 +63,9 @@ Bounds for which the level of available verification is currently at minimal lev
 | [22b](https://teorth.github.io/optimizationproblems/constants/22b.html) | Tight alternating knot constant | 0.0833 (1.81846*) | 6.9688 (6.961982327*) |
 | [22c](https://teorth.github.io/optimizationproblems/constants/22c.html) | Minimum Length of Nontrivial Knots | 31.32 (32.74293447*) | 32.7429345 (32.74293448*) |
 | [22d](https://teorth.github.io/optimizationproblems/constants/22d.html) | Minimum distortion of a trefoil | $5\pi/3$ (6.904799334*) | 6.904799335* |
+| [22e](https://teorth.github.io/optimizationproblems/constants/22e.html) | Least Möbius energy of a nontrivial knot | 74.41204288\* | 74.41204289\* |
+| [22f](https://teorth.github.io/optimizationproblems/constants/22f.html) | Shortest paper Möbius band with knotted boundary | $\sqrt{3}$\* | 2.8219\* |
+| [22g](https://teorth.github.io/optimizationproblems/constants/22g.html) | Least folded ribbonlength of a nontrivial knot | $5/22$\* | $4\sqrt{3}$\* |
 | [23a](https://teorth.github.io/optimizationproblems/constants/23a.html) | Smallest unsolved instance of the Hadamard conjecture | 2396 (3452*) | $\infty$ |
 | [23b](https://teorth.github.io/optimizationproblems/constants/23b.html) | Minimal condition number decay for sign matrices | $\frac{5}{23}$ (1/4*) | $1/2$ |
 | [23c](https://teorth.github.io/optimizationproblems/constants/23c.html) | Asymptotic counting exponent for partial Hadamard matrices | 1 | 3 (2*) |
@@ -90,7 +93,7 @@ Bounds for which the level of available verification is currently at minimal lev
 | [40a](https://teorth.github.io/optimizationproblems/constants/40a.html) | Lehmer’s Mahler measure constant | 1 | 1.176280... |
 | [40b](https://teorth.github.io/optimizationproblems/constants/40b.html) | Asymptotic Dobrowolski constant for Lehmer’s problem | $9/4$ | $\infty$ |
 | [41a](https://teorth.github.io/optimizationproblems/constants/41a.html) | Moving sofa constant | 2.2195 ($> 2.219531668$\*) | 2.37 (2.2195*)|
-| [41b](https://teorth.github.io/optimizationproblems/constants/41b.html) | Ambidextrous moving sofa constant | 1.64495521 | 1.78 (1.651*) |
+| [41b](https://teorth.github.io/optimizationproblems/constants/41b.html) | Ambidextrous moving sofa constant | 1.64495521 | 1.78 (1.644955219*) |
 | [42](https://teorth.github.io/optimizationproblems/constants/42a.html) | Turan's pure power sum constant | 0.50332 (0.5043*) | 0.686360751 (0.6863607419*) |
 | [43a](https://teorth.github.io/optimizationproblems/constants/43a.html) | Gilbert-Pollak conjecture (Steiner ratio) | $\sqrt{3}/2$ | $\sqrt{3}/2$ |
 | [43b](https://teorth.github.io/optimizationproblems/constants/43b.html) | Dimension-free Euclidean Steiner ratio | 0.62 (0.6698352123*) | 0.6698352124 |
